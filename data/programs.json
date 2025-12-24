@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "title": "Computer Training Program",
+        "description": "The Computer Training Program conducted by Yuva Samaj Sewa Rautahat aims to provide essential digital literacy skills to youth, students, and community members. Through this training, participants learn how to operate computers, understand basic hardware components, use Microsoft Office applications, search information online, improve typing skills, and communicate using digital tools. In today's world, computer knowledge is necessary for academic success, office work, government services, job applications, and overall personal development. This training empowers young individuals to become confident and capable in using technology for productivity and better opportunities. This program especially benefits school students, job seekers, beginners, and community members who lack access to structured computer education. Our team ensures each participant receives personal guidance and practical training.",
+        "center": "Shree Secondary School Binagara",
+        "location": "Rautahat",
+        "date_organized": "June 16, 2025",
+        "image": "assets\/images\/programs\/computer-training.jpg",
+        "slug": "computer-training",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 2,
+        "title": "C Programming Foundation Course",
+        "description": "The C Programming Course helps beginners understand how computer programs work. Through this training, students learn fundamental programming concepts such as variables, data types, loops, arrays, conditional statements, and functions. Practical exercises help participants improve logical thinking and problem-solving skills. This course is ideal for students interested in IT, software development, and computer science. C language builds the base for advanced programming languages like Java, Python, JavaScript, and C++. The training is fully beginner-friendly and includes simple examples, coding tasks, and real-life problem-solving exercises. Students gain confidence in writing and understanding basic code.",
+        "center": "Divya Gyan School",
+        "location": "Kathmandu",
+        "date_organized": "March 19, 2025",
+        "image": "assets\/images\/programs\/c-programming.jpg",
+        "slug": "c-programming",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 3,
+        "title": "Drug Awareness Campaign",
+        "description": "Yuva Samaj Sewa Rautahat regularly conducts Drug Awareness Campaigns to educate young people about the dangers of drug abuse. This program aims to prevent addiction among students and youth through education, counseling, real-life stories, and community engagement activities. The sessions highlight the short-term and long-term effects of drug use, mental health impacts, social consequences, and the importance of choosing a healthy lifestyle. Special activities include classroom sessions, poster presentations, group discussions, and motivational talks by experts. This campaign empowers youth to stay away from harmful substances and helps spread awareness within their families and communities. It has contributed to a more informed and responsible youth population in Rautahat.",
+        "center": "Shree Shankar Gaudar School",
+        "location": "Samanpur, Rautahat",
+        "date_organized": "December 18, 2024",
+        "image": "assets\/images\/programs\/drug-awareness.jpg",
+        "slug": "drug-awareness",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 4,
+        "title": "Hygiene & Cleanliness Camp",
+        "description": "Yuva Samaj Sewa Rautahat organizes Hygiene and Cleanliness Camps to promote proper sanitation practices among schoolchildren and local communities. This program encourages youth to adopt healthy habits such as handwashing, maintaining personal hygiene, and keeping their surroundings clean. These camps are often conducted in schools, where students participate in awareness sessions, cleaning activities, and demonstrations on proper sanitation practices. The program aims to reduce the spread of diseases and create a cleaner, healthier environment. The Hygiene & Cleanliness Camp empowers young children to become responsible citizens who care for their community and understand the importance of good hygiene.",
+        "center": "Shree Prathamik School",
+        "location": "Bakhri, Rautahat",
+        "date_organized": "December 23, 2024",
+        "image": "assets\/images\/programs\/hygiene-camp.jpg",
+        "slug": "hygiene-camp",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 5,
+        "title": "Quiz Competition Program",
+        "description": "The Quiz Competition Program aims to foster intellectual growth, enhance curiosity, and encourage healthy competition among students. Participants are tested in general knowledge, science, current affairs, history, and logical reasoning. This program helps develop teamwork, leadership skills, critical thinking, and confidence. Schools and colleges participate enthusiastically, and winners are recognized with certificates and awards to motivate continuous learning. Through this activity, Yuva Samaj Sewa Rautahat creates a supportive environment where young minds can grow academically and personally.",
+        "center": "Padma Shree College",
+        "location": "Kathmandu",
+        "date_organized": "August 10, 2025",
+        "image": "assets\/images\/programs\/quiz-competition.jpg",
+        "slug": "quiz-competition",
+        "created_at": "2024-01-01 00:00:00"
+    }
+]

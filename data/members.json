@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "Pappu Prasad Yadav",
+        "name_nepali": "पप्पु प्रसाद यादव",
+        "role": "President",
+        "image": "assets\/Member\/Pappu.png",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 2,
+        "name": "Mohisha Maharjan",
+        "name_nepali": "मोहीमा महर्जन",
+        "role": "Vice-President",
+        "image": "assets\/Member\/Mohisa.png",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 3,
+        "name": "Raju Yadav",
+        "name_nepali": "रजु यादव",
+        "role": "Secretary",
+        "image": "assets\/Member\/Raju.png",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 4,
+        "name": "Bikash Dhanushe",
+        "name_nepali": "विकास धनुषे",
+        "role": "Joint Secretary",
+        "image": "assets\/Member\/Bikash.png",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 5,
+        "name": "Sudha Thapa Magar",
+        "name_nepali": "सुधा थापा मगर",
+        "role": "Treasurer",
+        "image": "assets\/Member\/Sudha.png",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 6,
+        "name": "Ronak Poudel",
+        "name_nepali": "रोनक पौडेल",
+        "role": "Chief Advisor",
+        "image": "assets\/Member\/ronak.png",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 7,
+        "name": "Suraj Nepal",
+        "name_nepali": "सुरज नेपाल",
+        "role": "Tech Lead",
+        "image": "assets\/Member\/Suraj.jpg",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 8,
+        "name": "Krishna Mahara",
+        "name_nepali": "कृष्ण महरा",
+        "role": "Member",
+        "image": "assets\/Member\/Krishna.jpg",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 9,
+        "name": "Lalita Kumari",
+        "name_nepali": "ललिता कुमारी",
+        "role": "Member",
+        "image": "assets\/Member\/Lalita.jpg",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 10,
+        "name": "Nawnit Paudel",
+        "name_nepali": "नवनीत पौडेल",
+        "role": "Member",
+        "image": "assets\/Member\/nawnit-paudel.jpg",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 11,
+        "name": "Pamas Kulung Rai",
+        "name_nepali": "",
+        "role": "Member",
+        "image": "assets\/Member\/Pamas.png",
+        "created_at": "2024-01-01 00:00:00"
+    },
+    {
+        "id": 12,
+        "name": "Sheikh Atiullah",
+        "name_nepali": "",
+        "role": "Member",
+        "image": "assets\/Member\/Shieka.png",
+        "created_at": "2024-01-01 00:00:00"
+    }
+]
